@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Open Graph tags — this is what Instagram, Facebook, Messenger, WhatsApp show -->
+  <meta property="og:title" content="Check this out!" />
+  <meta property="og:description" content="You won't believe this photo" />
+  <meta property="og:image" content="/public/preview.jpeg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Card (also used by some apps) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Check this out!" />
+  <meta name="twitter:description" content="You won't believe this photo" />
+  <meta name="twitter:image" content="/public/preview.jpeg" />
+
+  <title>Welcome</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f0f2f5;
+      color: #333;
+    }
+    .container {
+      text-align: center;
+      padding: 40px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      max-width: 500px;
+    }
+    .container img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 1.5em; margin-bottom: 10px; }
+    p { color: #666; font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="/public/preview.jpeg" alt="Preview" />
+    <h1>Welcome!</h1>
+    <p>Thanks for visiting.</p>
+  </div>
+</body>
+</html>
